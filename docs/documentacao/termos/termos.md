@@ -17,6 +17,7 @@ Os termos a seguir são utilizados ao longo do relatório com sentido técnico e
 
 <table border="1" cellspacing="0" cellpadding="5">
   <tbody>
+    <tr><td><strong>Egresso</strong></td><td>Estudante que concluiu com êxito todos os componentes curriculares do curso em instituição da Rede Federal (RFEPCT) e tem situação de matrícula “concluída” na base da Plataforma Nilo Peçanha (PNP). Não inclui o estudante com situação de matrícula “integralizada”, ou seja, que concluiu a carga horária das unidades curriculares mas ainda não pode obter a certificação por não ter concluído estágio ou Trabalho de Conclusão de Curso, não ter realizado o Exame Nacional de Desempenho dos Estudantes (Enade), entre outros.</td></tr>
     <tr><td><strong>Instituição</strong></td><td>Entidade de ensino responsável pelo curso concluído pelo egresso (ex.: Instituto Federal, CEFET ou ETVs).</td></tr>
     <tr><td><strong>Campus</strong></td><td>Unidade físico-administrativa da instituição onde o curso foi ofertado e concluído.</td></tr>
     <tr><td><strong>Ano de conclusão</strong></td><td>Ano civil em que o estudante integralizou todos os requisitos acadêmicos e foi oficialmente diplomado.</td></tr>
